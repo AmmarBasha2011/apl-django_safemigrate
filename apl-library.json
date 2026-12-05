@@ -1,0 +1,20 @@
+{
+  "name": "django_safemigrate",
+  "package": "django-safemigrate",
+  "version": "1.0.0",
+  "title": "مكتبة django_safemigrate — مكتبة django_safemigrate للغة APL للغة APL",
+  "description": "مكتبة django_safemigrate للغة APL. كلمات عربية للغة APL تلف حزمة django_safemigrate.",
+  "entry": "django_safemigrate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-safemigrate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_safemigrate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_safemigrate"
+}
