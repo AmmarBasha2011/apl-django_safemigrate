@@ -1,0 +1,15 @@
+{
+ "lib": "django_safemigrate",
+ "published_words": 12,
+ "published_funcs": 9,
+ "published_consts": 3,
+ "dropped_syntax": 1,
+ "dropped_paths": [
+  "django_safemigrate.migrations.0001_initial.Migration"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 11,
+ "after_funcs": 8,
+ "after_consts": 3,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
