@@ -16,7 +16,6 @@ DJANGO_SAFEMIGRATE_FUNCS = {
     "دجانجو_سافيميجرات_ساف_بعد_ديبلوي": "django_safemigrate.Safe.after_deploy",
     "دجانجو_سافيميجرات_ساف_دائماً": "django_safemigrate.Safe.always",
     "دجانجو_سافيميجرات_ساف_قبل_ديبلوي": "django_safemigrate.Safe.before_deploy",
-    "دجانجو_سافيميجرات_ميجراتيونس_0001_ينيتيال_ميجراتيون": "django_safemigrate.migrations.0001_initial.Migration",
     "دجانجو_سافيميجرات_وهين": "django_safemigrate.When",
 }
 
