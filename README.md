@@ -24,7 +24,7 @@ pip install django-safemigrate
 
 ## الكلمات اللي بتضيفها
 
-**12 عنصراً عربياً** (الدوال: 9، الثوابت: 3).
+**11 عنصراً عربياً** (الدوال: 8، الثوابت: 3).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -35,7 +35,6 @@ pip install django-safemigrate
 | `دجانجو_سافيميجرات_ساف_بعد_ديبلوي` | `django_safemigrate.Safe.after_deploy` | دالة |
 | `دجانجو_سافيميجرات_ساف_دائماً` | `django_safemigrate.Safe.always` | دالة |
 | `دجانجو_سافيميجرات_ساف_قبل_ديبلوي` | `django_safemigrate.Safe.before_deploy` | دالة |
-| `دجانجو_سافيميجرات_ميجراتيونس_0001_ينيتيال_ميجراتيون` | `django_safemigrate.migrations.0001_initial.Migration` | دالة |
 | `دجانجو_سافيميجرات_وهين` | `django_safemigrate.When` | دالة |
 | `دجانجو_سافيميجرات_تشيك_فيلور_ميساج` | `django_safemigrate.check.FAILURE_MESSAGE` | ثابت |
 | `دجانجو_سافيميجرات_تشيك_ميسينج_SAFE_ميساج` | `django_safemigrate.check.MISSING_SAFE_MESSAGE` | ثابت |
